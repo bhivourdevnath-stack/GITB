@@ -8145,5 +8145,81 @@
     "description": "Play a quick arcade challenge that tests your movement, timing, reflexes, or scoring skills.",
     "featured": false,
     "status": "unverified"
+  },
+  {
+    "id": "ai-overrun-weaver-run",
+    "name": "AI Overrun: Weaver Run",
+    "url": "https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive",
+    "type": "game",
+    "category": "arcade",
+    "tags": [
+      "Driving",
+      "3D",
+      "Single-player"
+    ],
+    "description": "Drive an eight-legged walker through city traffic while keeping at least half its hull intact.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "apexgp",
+    "name": "ApexGP",
+    "url": "https://www.playapexgp.xyz",
+    "type": "game",
+    "category": "racing",
+    "tags": [
+      "Racing",
+      "Multiplayer",
+      "Simulator"
+    ],
+    "description": "Race open-wheel cars on generated circuits in a free 3D browser game.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "schizle",
+    "name": "Schizle",
+    "url": "https://schizle.org/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Logic",
+      "Daily",
+      "No account"
+    ],
+    "description": "Read fictional case evidence and identify the report that contradicts the clues.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "checkersclub",
+    "name": "CheckersClub",
+    "url": "https://checkersclub.com/",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Checkers",
+      "Draughts",
+      "Multiplayer",
+      "Strategy"
+    ],
+    "description": "Play American, Spanish, Brazilian and international draughts against people or computer opponents.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "minecraft-krillion",
+    "name": "Minecraft Krillion",
+    "url": "https://minecraftkrillion.net/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Minecraft",
+      "Daily",
+      "Quiz"
+    ],
+    "description": "Answer daily timed Minecraft prompts, with rarer answers digging farther toward bedrock.",
+    "featured": false,
+    "status": "active"
   }
 ]
