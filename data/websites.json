@@ -41,5 +41,67 @@
     "description": "Discover free and experimental browser games from independent creators.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "fiddlebops-guides",
+    "name": "FiddleBops guides and browser games",
+    "url": "https://fiddlebops.work/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Browser games",
+      "Game guides",
+      "Fan resource"
+    ],
+    "description": "An independent resource for FiddleBops and related music-mixing games, with a fan wiki, beginner guides, and links to browser players. It identifies third-party players and explains that it did not create the game.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "misidegame-guides",
+    "name": "MiSide Game fan guides",
+    "url": "https://misidegame.net/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Browser games",
+      "Game guides",
+      "Fan resource"
+    ],
+    "description": "An independent MiSide and Mita guide covering release and version differences, first-visit tips, and related horror and escape browser games. It links to AIHASTO’s original Steam release and identifies the site’s browser build as separate.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "curverush-guides",
+    "name": "CurveRush.run game guides",
+    "url": "https://curverush.run/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Browser games",
+      "Game guides",
+      "Fan resource"
+    ],
+    "description": "An independent browser-game guide and portal for Curve Rush and related timing and movement games. It credits AZGames, explains the hold-to-descend and release-to-launch controls, and offers troubleshooting for the browser player.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "ant-games",
+    "name": "Ant Games",
+    "url": "https://antgames.ai/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Indie",
+      "Browser",
+      "3D",
+      "Strategy",
+      "Simulation"
+    ],
+    "description": "Free, no pay to win, no sign-up original browser games playable on desktop and mobile.",
+    "featured": false,
+    "status": "active"
   }
 ]

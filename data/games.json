@@ -8208,6 +8208,22 @@
     "status": "active"
   },
   {
+    "id": "warship-workshop",
+    "name": "Warship Workshop",
+    "url": "https://antgames.ai/play/warship-workshop/#play",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Strategy",
+      "3D",
+      "Auto-Battler",
+      "Spaceship Builder"
+    ],
+    "description": "Build a 3D warship from 289 parts across 30 hulls, set your tactic, and climb a 1,000-place online ladder.",
+    "featured": false,
+    "status": "active"
+  },
+  {
     "id": "minecraft-krillion",
     "name": "Minecraft Krillion",
     "url": "https://minecraftkrillion.net/",
@@ -8219,6 +8235,54 @@
       "Quiz"
     ],
     "description": "Answer daily timed Minecraft prompts, with rarer answers digging farther toward bedrock.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "bridge-stress-test",
+    "name": "Bridge Stress Test",
+    "url": "https://antgames.ai/play/bridge-stress-test/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Physics",
+      "Simulation",
+      "Bridge Building",
+      "Trains"
+    ],
+    "description": "Draw railway truss bridges across 60 levels and test them with trains, live stress colours, and slow-motion replays.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "scarecrow-smasher",
+    "name": "Scarecrow Smasher",
+    "url": "https://antgames.ai/play/scarecrow-smasher/",
+    "type": "game",
+    "category": "action",
+    "tags": [
+      "Action",
+      "Arena Brawler",
+      "Survivors-like",
+      "3D"
+    ],
+    "description": "Move to whip a chained iron ball through eight waves of scarecrows and the Scarecrow King, picking upgrade cards each run.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "star-against-the-dark",
+    "name": "Star Against the Dark",
+    "url": "https://antgames.ai/play/star-against-the-dark/",
+    "type": "game",
+    "category": "arcade",
+    "tags": [
+      "Roguelite",
+      "Space",
+      "Bullet Heaven",
+      "Daily Run"
+    ],
+    "description": "Play as a newborn star whipping orbiting worlds as weapons across five epochs and five multi-phase bosses.",
     "featured": false,
     "status": "active"
   }
