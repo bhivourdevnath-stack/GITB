@@ -15,14 +15,14 @@
             <span class="text-roll">worth playing.</span>
         </h1><br>
         <p>Explore curated browser games and jump straight to the original game site.</p>
-        <form class="hero-search" method="get" action="{{ url_for('directory') }}" role="search">
+        <form class="hero-search" method="get" action="{{ url_for('routes.directory') }}" role="search">
             <label class="sr-only" for="home-search">Search games</label>
             <input id="home-search" name="q" type="search" placeholder="Search games, genres or websites">
             <button type="submit">Search</button>
         </form>
         <div class="quick-links">
             {% for category in categories[:6] %}
-            <a href="{{ url_for('directory', category=category.id) }}">{{ category.name }}</a>
+            <a href="{{ url_for('routes.directory', category=category.id) }}">{{ category.name }}</a>
             {% endfor %}
         </div>
     </section>
@@ -30,7 +30,7 @@
     <section class="game-collection featured-collection" aria-labelledby="featured-heading">
         <div class="collection-heading">
             <div><p class="section-kicker">Start here</p><h2 id="featured-heading">Featured games</h2></div>
-            <a href="{{ url_for('directory') }}">See all →</a>
+            <a href="{{ url_for('routes.directory') }}">See all →</a>
         </div>
         <div class="game-grid">
             {% for resource in featured_resources %}
@@ -47,7 +47,7 @@
     <section class="game-collection" aria-labelledby="collection-{{ collection.id }}">
         <div class="collection-heading">
             <div><p class="section-kicker">Browse games</p><h2 id="collection-{{ collection.id }}">{{ collection.name }}</h2></div>
-            <a href="{{ url_for('directory', category=collection.id) }}">See all →</a>
+            <a href="{{ url_for('routes.directory', category=collection.id) }}">See all →</a>
         </div>
         <div class="game-grid">
             {% for resource in collection.resources %}

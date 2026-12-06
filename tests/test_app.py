@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlparse
 
-import app as app_module
+import catalog as catalog_module
 from app import app, validate_catalog
 
 
@@ -122,7 +122,7 @@ def test_malformed_catalog_fails_safely(monkeypatch, tmp_path):
     (tmp_path / "games.json").write_text("not json", encoding="utf-8")
     (tmp_path / "websites.json").write_text("[]", encoding="utf-8")
     (tmp_path / "categories.json").write_text("[]", encoding="utf-8")
-    monkeypatch.setattr(app_module, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(catalog_module, "DATA_DIR", tmp_path)
     client = app.test_client()
 
     assert client.get("/").status_code == 200

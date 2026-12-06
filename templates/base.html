@@ -13,7 +13,7 @@
 </head>
 <body class="{% block body_class %}{% endblock %}">
     <header class="site-header">
-        <a class="brand" href="{{ url_for('index') }}" aria-label="GITB — Games in the browser home" title="Games in the browser">
+        <a class="brand" href="{{ url_for('routes.index') }}" aria-label="GITB — Games in the browser home" title="Games in the browser">
             <span class="brand-mark">▣</span>
             <span class="brand-copy">
                 <strong>GITB</strong>
@@ -21,18 +21,18 @@
             </span>
         </a>
         <nav class="main-nav" aria-label="Main navigation">
-            <a href="{{ url_for('directory') }}" class="{% if request.endpoint == 'directory' %}active{% endif %}">Directory</a>
-            <a href="{{ url_for('contribute') }}" class="{% if request.endpoint == 'contribute' %}active{% endif %}">Contribute</a>
-            <a href="{{ url_for('about') }}" class="{% if request.endpoint == 'about' %}active{% endif %}">About</a>
-            <a href="{{ url_for('directory') }}" class="nav-search" aria-label="Search directory">⌕ <span>Search games...</span></a>
+            <a href="{{ url_for('routes.directory') }}" class="{% if request.endpoint == 'routes.directory' %}active{% endif %}">Directory</a>
+            <a href="{{ url_for('routes.contribute') }}" class="{% if request.endpoint == 'routes.contribute' %}active{% endif %}">Contribute</a>
+            <a href="{{ url_for('routes.about') }}" class="{% if request.endpoint == 'routes.about' %}active{% endif %}">About</a>
+            <a href="{{ url_for('routes.directory') }}" class="nav-search" aria-label="Search directory">⌕ <span>Search games...</span></a>
         </nav>
     </header>
     {% block content %}{% endblock %}
     <footer class="site-footer page-shell">
-        <a class="brand" href="{{ url_for('index') }}" title="Games in the browser"><span class="brand-mark">▣</span><span>GITB</span></a>
+        <a class="brand" href="{{ url_for('routes.index') }}" title="Games in the browser"><span class="brand-mark">▣</span><span>GITB</span></a>
         <nav aria-label="Footer navigation">
-            <a href="{{ url_for('about') }}">About</a>
-            <a href="{{ url_for('contribute') }}">Contribute</a>
+            <a href="{{ url_for('routes.about') }}">About</a>
+            <a href="{{ url_for('routes.contribute') }}">Contribute</a>
             <a href="https://github.com/bhivourdevnath-stack/GameLink" target="_blank" rel="noopener">GitHub</a>
         </nav>
     </footer>

@@ -2,7 +2,7 @@
 {% block title %}Directory — GITB{% endblock %}
 {% block content %}
 <main class="directory-page page-shell">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ url_for('index') }}">GITB</a><span>›</span><span>Directory</span></nav>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ url_for('routes.index') }}">GITB</a><span>›</span><span>Directory</span></nav>
     <section class="directory-heading">
         <h1 class="text-roll">Find your next browser game.</h1>
         <p>Curated games and game websites. No downloads to get in the way — just pick a link and play.</p>
@@ -11,21 +11,21 @@
     <div class="directory-layout">
         <aside class="category-sidebar">
             <nav class="category-nav" aria-label="Game categories">
-                <a class="category-item {% if category == 'all' %}active{% endif %}" href="{{ url_for('directory', q=query, type=resource_type) }}">All games</a>
+                <a class="category-item {% if category == 'all' %}active{% endif %}" href="{{ url_for('routes.directory', q=query, type=resource_type) }}">All games</a>
                 {% for item in categories %}
-                <a class="category-item {% if category == item.id %}active{% endif %}" href="{{ url_for('directory', category=item.id, q=query, type=resource_type) }}">{{ item.name }}</a>
+                <a class="category-item {% if category == item.id %}active{% endif %}" href="{{ url_for('routes.directory', category=item.id, q=query, type=resource_type) }}">{{ item.name }}</a>
                 {% endfor %}
             </nav>
             <section class="directory-help">
                 <h2>Missing a great link?</h2>
                 <p>Help the next player find it. Suggest a browser game or website worth exploring.</p>
-                <a class="button button-secondary" href="{{ url_for('contribute') }}">+ &nbsp; Submit a link</a>
+                <a class="button button-secondary" href="{{ url_for('routes.contribute') }}">+ &nbsp; Submit a link</a>
                 <small>Links open third-party websites and may ask you to accept their own policies.</small>
             </section>
         </aside>
 
         <section class="directory-results">
-            <form class="directory-search" role="search" method="get" action="{{ url_for('directory') }}">
+            <form class="directory-search" role="search" method="get" action="{{ url_for('routes.directory') }}">
                 <label class="sr-only" for="directory-query">Search games and websites</label>
                 <input id="directory-query" name="q" value="{{ query }}" type="search" placeholder="Search by game, website or genre..." autocomplete="off">
                 <input type="hidden" name="category" value="{{ category }}">
@@ -53,7 +53,7 @@
                     {% endfor %}
                     {% if group.show_all %}
                     <div class="directory-section-show-all">
-                        <a href="{{ url_for('directory', category=group.id, q=query, type=resource_type) }}">Show all →</a>
+                        <a href="{{ url_for('routes.directory', category=group.id, q=query, type=resource_type) }}">Show all →</a>
                     </div>
                     {% endif %}
                 </section>
@@ -65,18 +65,18 @@
             {% if pagination and pagination.pages > 1 %}
             <nav class="directory-pagination" aria-label="Directory pages">
                 {% if pagination.has_prev %}
-                <a href="{{ url_for('directory', category=category, q=query, type=resource_type, page=pagination.page - 1) }}">Previous</a>
+                <a href="{{ url_for('routes.directory', category=category, q=query, type=resource_type, page=pagination.page - 1) }}">Previous</a>
                 {% endif %}
                 {% for page_number in range(1, pagination.pages + 1) %}
-                <a class="{% if page_number == pagination.page %}active{% endif %}" href="{{ url_for('directory', category=category, q=query, type=resource_type, page=page_number) }}" {% if page_number == pagination.page %}aria-current="page"{% endif %}>{{ page_number }}</a>
+                <a class="{% if page_number == pagination.page %}active{% endif %}" href="{{ url_for('routes.directory', category=category, q=query, type=resource_type, page=page_number) }}" {% if page_number == pagination.page %}aria-current="page"{% endif %}>{{ page_number }}</a>
                 {% endfor %}
                 {% if pagination.has_next %}
-                <a href="{{ url_for('directory', category=category, q=query, type=resource_type, page=pagination.page + 1) }}">Next</a>
+                <a href="{{ url_for('routes.directory', category=category, q=query, type=resource_type, page=pagination.page + 1) }}">Next</a>
                 {% endif %}
             </nav>
             {% if not pagination.has_next %}
             <div class="directory-show-all">
-                <a href="{{ url_for('directory', category=category, q=query, type=resource_type, show_all='1') }}">Show all links</a>
+                <a href="{{ url_for('routes.directory', category=category, q=query, type=resource_type, show_all='1') }}">Show all links</a>
             </div>
             {% endif %}
             {% endif %}
