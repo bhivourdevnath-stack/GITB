@@ -8285,5 +8285,111 @@
     "description": "Play as a newborn star whipping orbiting worlds as weapons across five epochs and five multi-phase bosses.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "pusula-arena",
+    "name": "Pusula Arena",
+    "url": "https://cxkki.github.io/pusula-arena/",
+    "type": "game",
+    "category": "action",
+    "tags": [
+      "Fighting",
+      "3D",
+      "Local multiplayer"
+    ],
+    "description": "Fight as one of 15 pirate captains, clear solo waves, or duel a friend on one keyboard.",
+    "featured": false,
+    "status": "unverified"
+  },
+  {
+    "id": "signal-station",
+    "name": "Signal Station",
+    "url": "https://gta6fullmap.com/gta-6/tenebrae-lux#play",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Puzzle",
+      "Logic",
+      "Browser game"
+    ],
+    "description": "Switch off a coastal relay grid and sort six intercepted logs by date to restore the beacon.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "a-guilds-tale-hold-the-line",
+    "name": "A Guild's Tale: Hold the Line",
+    "url": "https://puredalek.github.io/a-guilds-tale-press-kit/hold-the-line.html",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Tactics",
+      "Turn-based",
+      "Strategy"
+    ],
+    "description": "Choose Slash or Guard for three recruits and keep them all alive through two tactical rounds.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "tenpai-gg",
+    "name": "Tenpai.gg",
+    "url": "https://tenpai.gg/",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Mahjong",
+      "Multiplayer",
+      "Puzzle"
+    ],
+    "description": "Play riichi mahjong against people or bots and solve daily discard puzzles in your browser.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "batter-hurry",
+    "name": "Batter Hurry!",
+    "url": "https://webgamesdaily.com/batter-hurry",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Trivia",
+      "Daily",
+      "Casual"
+    ],
+    "description": "Answer five trivia questions before the pancakes burn in a daily challenge or practice round.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "ai-overrun-living-city",
+    "name": "AI Overrun: Living City",
+    "url": "https://ai-overrun-living-city.jk939393.chatgpt.site/",
+    "type": "game",
+    "category": "action",
+    "tags": [
+      "Action",
+      "3D",
+      "Open world",
+      "Violence"
+    ],
+    "description": "Explore a 3D city sandbox on foot or in vehicles and complete optional objectives; contains graphic fictional violence.",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "glorious-gulp-six-little-bites",
+    "name": "Glorious Gulp: Six Little Bites",
+    "url": "https://sjouheim.com/glorious-gulp/six-little-bites/match-my-bites.html",
+    "type": "game",
+    "category": "arcade",
+    "tags": [
+      "Arcade",
+      "Casual",
+      "Touch"
+    ],
+    "description": "Feed a fish six pellets in a 45-second browser challenge and share your score with a friend.",
+    "featured": false,
+    "status": "active"
   }
 ]
