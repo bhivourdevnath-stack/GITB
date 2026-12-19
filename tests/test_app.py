@@ -139,6 +139,13 @@ def test_games_use_genre_categories():
     assert b"Browser Games" not in app.test_client().get("/directory").data
 
 
+def test_propeloton_manager_is_in_directory():
+    response = app.test_client().get("/directory?category=sports")
+
+    assert response.status_code == 200
+    assert b"ProPeloton Manager" in response.data
+
+
 def test_catalog_categories_are_ordered():
     categories = json.loads((DATA_DIR / "categories.json").read_text(encoding="utf-8"))
     orders = [category["order"] for category in categories]

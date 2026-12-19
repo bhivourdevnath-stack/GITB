@@ -8391,5 +8391,23 @@
     "description": "Feed a fish six pellets in a 45-second browser challenge and share your score with a friend.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "propeloton-manager",
+    "name": "ProPeloton Manager",
+    "url": "https://propelotonmanager.com/",
+    "type": "game",
+    "category": "sports",
+    "tags": [
+      "Cycling",
+      "Sports",
+      "Management",
+      "Simulation",
+      "Multiplayer",
+      "Free-to-play"
+    ],
+    "description": "Manage professional cycling teams, recruit riders, develop training programs and compete against other teams throughout the cycling season.",
+    "featured": false,
+    "status": "active"
   }
 ]
