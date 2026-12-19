@@ -21,6 +21,27 @@ def test_home_page():
     assert b"Agar.io" in response.data
 
 
+def test_requested_games_are_featured_on_homepage():
+    response = app.test_client().get("/")
+
+    assert response.status_code == 200
+    for game_name in (b"Geometry Dash", b"Web GTA", b"Buckshot Roulette", b"GTA Vice City"):
+        assert game_name in response.data
+
+    games = json.loads((DATA_DIR / "games.json").read_text(encoding="utf-8"))
+    requested_urls = {
+        "https://playgdweb.itch.io/geometry-dash",
+        "https://teozeng.dev/web-gta/",
+        "https://truffled.lol/iframe.html?url=/games/buckshot/index.html",
+        "https://quenq.com/apps/vice-city/",
+    }
+    featured_urls = {
+        game["url"] for game in games
+        if game["featured"] and game["url"] in requested_urls
+    }
+    assert featured_urls == requested_urls
+
+
 def test_google_site_verification_file_is_served_from_root():
     response = app.test_client().get("/google164e75b51e8f2f1b.html")
 

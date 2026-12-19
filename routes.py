@@ -27,7 +27,7 @@ def index():
             })
     return render_template(
         "index.html",
-        featured_resources=featured[:6],
+        featured_resources=featured,
         categories=categories,
         category_names=category_names,
         collections=collections,

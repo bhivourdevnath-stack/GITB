@@ -248,16 +248,29 @@
   {
     "id": "gta-vice-city",
     "name": "GTA Vice City",
-    "url": "https://joncodeofficial.github.io/gta-vice-city-wasm/",
+    "url": "https://quenq.com/apps/vice-city/",
     "type": "game",
     "category": "action",
     "tags": [
       "Open world",
-      "Action",
-      "WASM"
+      "Action"
     ],
-    "description": "A browser-based WebAssembly version of Grand Theft Auto: Vice City.",
-    "featured": false,
+    "description": "Play Vice City in your browser.",
+    "featured": true,
+    "status": "unverified"
+  },
+  {
+    "id": "web-gta",
+    "name": "Web GTA",
+    "url": "https://teozeng.dev/web-gta/",
+    "type": "game",
+    "category": "action",
+    "tags": [
+      "Action",
+      "Open world"
+    ],
+    "description": "A browser-based Grand Theft Auto game.",
+    "featured": true,
     "status": "unverified"
   },
   {
@@ -2045,15 +2058,15 @@
   {
     "id": "geometry-dash",
     "name": "Geometry Dash",
-    "url": "https://geometrydashonline.com/",
+    "url": "https://playgdweb.itch.io/geometry-dash",
     "type": "game",
-    "category": "action",
+    "category": "arcade",
     "tags": [
       "Rhythm",
       "Platform"
     ],
     "description": "Jump through rhythm-based obstacle courses in the browser.",
-    "featured": false,
+    "featured": true,
     "status": "unverified"
   },
   {
@@ -3649,6 +3662,20 @@
       "Arcade"
     ],
     "description": "Play a quick arcade challenge that tests your movement, timing, reflexes, or scoring skills.",
+    "featured": true,
+    "status": "unverified"
+  },
+  {
+    "id": "buckshot-roulette",
+    "name": "Buckshot Roulette",
+    "url": "https://truffled.lol/iframe.html?url=/games/buckshot/index.html",
+    "type": "game",
+    "category": "action",
+    "tags": [
+      "Action",
+      "Strategy"
+    ],
+    "description": "Play Buckshot Roulette in your browser.",
     "featured": true,
     "status": "unverified"
   },
