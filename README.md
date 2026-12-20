@@ -2,28 +2,6 @@
 
 GITB is a curated directory for discovering browser games and websites that provide browser games. It is a lightweight Flask application and does not host or embed games.
 
-## Requirements
-
-- Python 3.10 or newer
-
-## Local development
-
-Create and activate a virtual environment:
-
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-Install dependencies and run the app:
-
-```powershell
-python -m pip install -r requirements.txt
-flask --app app run --debug
-```
-
-Then open `http://127.0.0.1:5000`.
-
 ## Catalog format
 
 Add games to `data/games.json` and game portals or resource websites to `data/websites.json`. Every resource uses this schema:
@@ -65,13 +43,7 @@ The contribution workflow uses GitHub Issues and pull requests on the [GITB repo
 
 Maintainers review submissions for a valid URL, duplicate entries, the correct category, a useful description, and safety. Approval is required before a pull request is merged, and opening an issue does not update the live catalog automatically.
 
-## Project layout
 
-- `app.py` — Flask application and routes
-- `templates/` — Jinja templates
-- `static/` — CSS, JavaScript, and images
-- `data/` — JSON catalog data
-- `tests/` — automated tests
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
