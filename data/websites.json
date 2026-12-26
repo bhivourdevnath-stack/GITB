@@ -103,5 +103,19 @@
     "description": "Free, no pay to win, no sign-up original browser games playable on desktop and mobile.",
     "featured": false,
     "status": "active"
+  },
+  {
+         "id":"playretrohub",
+    "name":"PlayRetroHub",
+    "url":"https://playretrohub.com/",
+    "type":"website",
+    "category":"websites",
+    "tags":[
+      "Retro",
+      "Classic"
+    ],
+    "description":"Browser hub of classic game ports and collections: 14,000+ retro games (NES, SNES, GBA, Mega Drive, Game Boy, N64) playable in the browser, free, no downloads, with save states and 2-player support.",
+    "featured":false,
+    "status":"active"
   }
 ]
