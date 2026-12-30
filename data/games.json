@@ -8438,6 +8438,21 @@
     "status": "active"
   },
   {
+    "id": "died-here-shifting-hall",
+    "name": "Died Here: The Shifting Hall",
+    "url": "https://diedhere-ak6.pages.dev/play",
+    "type": "game",
+    "category": "arcade",
+    "tags": [
+      "Arcade",
+      "Platformer",
+      "Puzzle",
+      "Single-player"
+    ],
+    "description": "Cross three halls while a ghost repeats your last jumps and shifting gaps make each route harder to judge.",
+    "featured": false,
+    "status": "unverified"
+
     "id": "wordjump",
     "name": "WordJump",
     "url": "https://wordjump.fun/",
@@ -8466,6 +8481,7 @@
     "description": "A top-down online RPG with seven schools, monster hunts, equipment, and parties of up to five. Intended for ages 16+; optional purchases include randomized items.",
     "featured": false,
     "status": "unverified"
+
 
   }
 ]
