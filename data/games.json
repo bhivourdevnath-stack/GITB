@@ -8484,7 +8484,21 @@
     "description": "A top-down online RPG with seven schools, monster hunts, equipment, and parties of up to five. Intended for ages 16+; optional purchases include randomized items.",
     "featured": false,
     "status": "unverified"
-
-
+  },
+  {
+    "id": "last-derby",
+    "name": "LAST DERBY (five-race demo)",
+    "url": "https://last-derby-demo.devbottle.chatgpt.site/?lang=en",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Strategy",
+      "Horse racing",
+      "Narrative",
+      "Mature themes"
+    ],
+    "description": "A five-race narrative strategy demo with simulated betting and threats of violence; intended for adults 19+.",
+    "featured": false,
+    "status": "unverified"
   }
 ]
