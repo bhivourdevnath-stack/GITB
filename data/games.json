@@ -8436,5 +8436,21 @@
     "description": "Manage professional cycling teams, recruit riders, develop training programs and compete against other teams throughout the cycling season.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "lantern-dynasty",
+    "name": "Lantern Dynasty",
+    "url": "https://lanterndynasty.com/play/",
+    "type": "game",
+    "category": "multiplayer",
+    "tags": [
+      "RPG",
+      "Multiplayer",
+      "Fantasy",
+      "Online"
+    ],
+    "description": "A top-down online RPG with seven schools, monster hunts, equipment, and parties of up to five. Intended for ages 16+; optional purchases include randomized items.",
+    "featured": false,
+    "status": "unverified"
   }
 ]
