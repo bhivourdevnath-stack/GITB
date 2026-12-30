@@ -8436,5 +8436,20 @@
     "description": "Manage professional cycling teams, recruit riders, develop training programs and compete against other teams throughout the cycling season.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "sundial-strait",
+    "name": "Sundial Strait",
+    "url": "https://lz020316.github.io/sundial-strait/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Puzzle",
+      "Daily",
+      "Logic"
+    ],
+    "description": "Guide a ferry across every route exactly once and finish at the lighthouse; each crossing switches between day and night.",
+    "featured": false,
+    "status": "active"
   }
 ]
