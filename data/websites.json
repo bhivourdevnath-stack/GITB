@@ -117,5 +117,20 @@
     "description":"Browser hub of classic game ports and collections: 14,000+ retro games (NES, SNES, GBA, Mega Drive, Game Boy, N64) playable in the browser, free, no downloads, with save states and 2-player support.",
     "featured":false,
     "status":"active"
+  },
+  {
+    "id": "little-game-hall",
+    "name": "Little Game Hall",
+    "url": "https://littlegamehall.com/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Puzzle",
+      "Arcade",
+      "Board games"
+    ],
+    "description": "A collection of free puzzle, arcade, and board games playable in mobile and desktop browsers without downloads or sign-up.",
+    "featured": false,
+    "status": "active"
   }
 ]
