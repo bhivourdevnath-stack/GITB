@@ -8438,6 +8438,18 @@
     "status": "active"
   },
   {
+    "id": "last-derby",
+    "name": "LAST DERBY (five-race demo)",
+    "url": "https://last-derby-demo.devbottle.chatgpt.site/?lang=en",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Strategy",
+      "Horse racing",
+      "Narrative",
+      "Mature themes"
+    ],
+    "description": "A five-race narrative strategy demo with simulated betting and threats of violence; intended for adults 19+.",
     "id": "sundial-strait",
     "name": "Sundial Strait",
     "url": "https://lz020316.github.io/sundial-strait/",
