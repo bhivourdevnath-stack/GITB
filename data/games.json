@@ -8450,6 +8450,31 @@
       "Mature themes"
     ],
     "description": "A five-race narrative strategy demo with simulated betting and threats of violence; intended for adults 19+.",
+    "id": "sundial-strait",
+    "name": "Sundial Strait",
+    "url": "https://lz020316.github.io/sundial-strait/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Puzzle",
+      "Daily",
+      "Logic"
+    ],
+    "description": "Guide a ferry across every route exactly once and finish at the lighthouse; each crossing switches between day and night.",
+    "featured": false,
+    "status": "active"
+    "id": "died-here-shifting-hall",
+    "name": "Died Here: The Shifting Hall",
+    "url": "https://diedhere-ak6.pages.dev/play",
+    "type": "game",
+    "category": "arcade",
+    "tags": [
+      "Arcade",
+      "Platformer",
+      "Puzzle",
+      "Single-player"
+    ],
+    "description": "Cross three halls while a ghost repeats your last jumps and shifting gaps make each route harder to judge.",
     "featured": false,
     "status": "unverified"
   },
@@ -8482,6 +8507,36 @@
       "Online"
     ],
     "description": "A top-down online RPG with seven schools, monster hunts, equipment, and parties of up to five. Intended for ages 16+; optional purchases include randomized items.",
+    "featured": false,
+    "status": "unverified"
+  },
+  {
+    "id": "sundial-strait",
+    "name": "Sundial Strait",
+    "url": "https://lz020316.github.io/sundial-strait/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Puzzle",
+      "Daily",
+      "Logic"
+    ],
+    "description": "Guide a ferry across every route exactly once and finish at the lighthouse; each crossing switches between day and night.",
+    "featured": false,
+    "status": "active"
+
+    "id": "last-derby",
+    "name": "LAST DERBY (five-race demo)",
+    "url": "https://last-derby-demo.devbottle.chatgpt.site/?lang=en",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Strategy",
+      "Horse racing",
+      "Narrative",
+      "Mature themes"
+    ],
+    "description": "A five-race narrative strategy demo with simulated betting and threats of violence; intended for adults 19+.",
     "featured": false,
     "status": "unverified"
 
