@@ -119,6 +119,7 @@
     "status":"active"
   },
   {
+
     "id": "keypad-era",
     "name": "Keypad Era",
     "url": "https://xianliflc.github.io/java_port_games/index.en.html",
@@ -132,5 +133,19 @@
     "description": "A collection of unofficial browser ports of classic J2ME phone games with bug fixes, control improvements, and added content.",
     "featured": false,
     "status": "unverified"
+    "id": "little-game-hall",
+    "name": "Little Game Hall",
+    "url": "https://littlegamehall.com/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Puzzle",
+      "Arcade",
+      "Board games"
+    ],
+    "description": "A collection of free puzzle, arcade, and board games playable in mobile and desktop browsers without downloads or sign-up.",
+    "featured": false,
+    "status": "active"
+
   }
 ]
