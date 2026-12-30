@@ -117,5 +117,20 @@
     "description":"Browser hub of classic game ports and collections: 14,000+ retro games (NES, SNES, GBA, Mega Drive, Game Boy, N64) playable in the browser, free, no downloads, with save states and 2-player support.",
     "featured":false,
     "status":"active"
+  },
+  {
+    "id": "keypad-era",
+    "name": "Keypad Era",
+    "url": "https://xianliflc.github.io/java_port_games/index.en.html",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Retro",
+      "J2ME",
+      "Game ports"
+    ],
+    "description": "A collection of unofficial browser ports of classic J2ME phone games with bug fixes, control improvements, and added content.",
+    "featured": false,
+    "status": "unverified"
   }
 ]
