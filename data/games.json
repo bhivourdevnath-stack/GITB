@@ -8436,5 +8436,21 @@
     "description": "Manage professional cycling teams, recruit riders, develop training programs and compete against other teams throughout the cycling season.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "wordjump",
+    "name": "WordJump",
+    "url": "https://wordjump.fun/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Word",
+      "Daily",
+      "Puzzle",
+      "Practice"
+    ],
+    "description": "A browser-based English word ladder with daily and practice modes: change one letter at a time to connect the start and target words.",
+    "featured": false,
+    "status": "active"
   }
 ]
