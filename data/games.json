@@ -8451,5 +8451,50 @@
     "description": "Guide a ferry across every route exactly once and finish at the lighthouse; each crossing switches between day and night.",
     "featured": false,
     "status": "active"
+    "id": "died-here-shifting-hall",
+    "name": "Died Here: The Shifting Hall",
+    "url": "https://diedhere-ak6.pages.dev/play",
+    "type": "game",
+    "category": "arcade",
+    "tags": [
+      "Arcade",
+      "Platformer",
+      "Puzzle",
+      "Single-player"
+    ],
+    "description": "Cross three halls while a ghost repeats your last jumps and shifting gaps make each route harder to judge.",
+    "featured": false,
+    "status": "unverified"
+
+    "id": "wordjump",
+    "name": "WordJump",
+    "url": "https://wordjump.fun/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Word",
+      "Daily",
+      "Puzzle",
+      "Practice"
+    ],
+    "description": "A browser-based English word ladder with daily and practice modes: change one letter at a time to connect the start and target words.",
+    "featured": false,
+    "status": "active"
+    "id": "lantern-dynasty",
+    "name": "Lantern Dynasty",
+    "url": "https://lanterndynasty.com/play/",
+    "type": "game",
+    "category": "multiplayer",
+    "tags": [
+      "RPG",
+      "Multiplayer",
+      "Fantasy",
+      "Online"
+    ],
+    "description": "A top-down online RPG with seven schools, monster hunts, equipment, and parties of up to five. Intended for ages 16+; optional purchases include randomized items.",
+    "featured": false,
+    "status": "unverified"
+
+
   }
 ]
