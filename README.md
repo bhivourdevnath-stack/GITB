@@ -28,6 +28,8 @@ The contribution workflow uses GitHub Issues and pull requests on the [GITB repo
 
 ### Suggest a resource or report a broken link
 
+`Create a pull request to get submitted quickly.`
+
 - Nontechnical contributors can open the direct [game link submission form](https://github.com/bhivourdevnath-stack/GameLink/issues/new?template=suggest-resource.yml) for a new game or website.
 - Open a [broken-link report](https://github.com/bhivourdevnath-stack/GameLink/issues/new?template=broken-link.yml) if an existing catalog URL no longer works.
 - Search the directory and existing issues before submitting so duplicate reports can be avoided.
