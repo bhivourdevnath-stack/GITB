@@ -8515,5 +8515,21 @@
     "description": "A top-down online RPG with seven schools, monster hunts, equipment, and parties of up to five. Intended for ages 16+; optional purchases include randomized items.",
     "featured": false,
     "status": "unverified"
+  },
+  {
+    "id": "splitpush-io",
+    "name": "Splitpush.io",
+    "url": "https://splitpush.io/",
+    "type": "game",
+    "category": "multiplayer",
+    "tags": [
+      "MOBA",
+      "2v2",
+      "Multiplayer",
+      "Strategy"
+    ],
+    "description": "A 2v2 browser MOBA where teams evolve geometric characters and push two lanes to destroy the enemy core. Guests can invite a teammate by code, and bots fill empty spots.",
+    "featured": false,
+    "status": "unverified"
   }
 ]
