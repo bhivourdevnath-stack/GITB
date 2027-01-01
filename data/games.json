@@ -8563,5 +8563,37 @@
     "description": "Real-time 3D World War II stealth tactics game in the browser, with five specialists and eight operations behind enemy lines.",
     "featured": false,
     "status": "unverified"
+  },
+  {
+    "id": "walk-and-guess",
+    "name": "Walk and Guess",
+    "url": "https://walkandguess.com/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Puzzle",
+      "Geography",
+      "3D",
+      "Browser game"
+    ],
+    "description": "Free 3D street-view geography game across hundreds of historic world cities in 180+ countries (regularly updated), with live weather, culture cards and 18 UI languages.",
+    "featured": false,
+    "status": "unverified"
+  },
+  {
+    "id": "wherele",
+    "name": "Wherele",
+    "url": "https://wherele.com/",
+    "type": "game",
+    "category": "puzzle",
+    "tags": [
+      "Puzzle",
+      "Geography",
+      "Languages",
+      "Daily"
+    ],
+    "description": "Free daily 5-stop World Tour browser game across 100+ world languages and regional accents (with 18 UI languages); listen to short clips and pinpoint each city.",
+    "featured": false,
+    "status": "unverified"
   }
 ]
