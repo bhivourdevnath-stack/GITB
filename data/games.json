@@ -8531,5 +8531,37 @@
     "description": "A 2v2 browser MOBA where teams evolve geometric characters and push two lanes to destroy the enemy core. Guests can invite a teammate by code, and bots fill empty spots.",
     "featured": false,
     "status": "unverified"
+  },
+  {
+    "id": "rome-war-of-empires",
+    "name": "Rome: War of Empires",
+    "url": "https://rome-war-of-empires.surge.sh/",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Strategy",
+      "RTS",
+      "3D",
+      "Browser game"
+    ],
+    "description": "Free 3D Roman real-time strategy game in the browser, with a campaign across 12 provinces, 6 collectible heroes and 4 factions.",
+    "featured": false,
+    "status": "unverified"
+  },
+  {
+    "id": "iron-ghosts-ww2-tactics",
+    "name": "Iron Ghosts: WW2 Tactics",
+    "url": "https://escuadron-alfa-preview.pages.dev/",
+    "type": "game",
+    "category": "strategy",
+    "tags": [
+      "Strategy",
+      "Stealth",
+      "Tactics",
+      "3D"
+    ],
+    "description": "Real-time 3D World War II stealth tactics game in the browser, with five specialists and eight operations behind enemy lines.",
+    "featured": false,
+    "status": "unverified"
   }
 ]
